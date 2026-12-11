@@ -5,207 +5,385 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PARRY Preview · Dec 11, 2026</title>
-<meta name="claude:search" content="PARRY, a daily video game news digest laid out like a late-90s import games magazine, as a single column on phones and a two-column spread on desktop. This test issue covers the free Silksong Sea of Sorrow expansion, the Exodus demo, Witcher 4, Dead Rising and It Takes Two sequels, upcoming releases and a rumor column. Dark purple pages, chrome masthead with a moving glint, magenta section bars, trailer buttons, source chips and a red rubber-stamp label that slams onto items.">
-<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Barlow:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+<meta name="claude:search" content="PARRY, a daily video game news digest done as a loud 90s punk zine: cut-out ransom-note headings, taped paper cards, stickers, halftone dots and a chrome logo with a moving glint. This test issue has 30 stories, led by The Duskbloods release date, Armored Core: Prisoner's Vigil, Lords of the Fallen II, Silksong's Sea of Sorrow, GTA VI and Disney Dreamlight Valley's Keepsake Sea, plus a release radar, rumor column and a GTA VI finds box. One column on phones, a two-column spread on desktop.">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Barlow:wght@400;700&family=VT323&family=Permanent+Marker&family=Special+Elite&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
 <style>
-/* VOICE loud magazine labels, plain factual reporting
-   IDEA a late-90s import games magazine, one issue a day
-   PICTURE the top story's trailer frame with a sticker and a play button
-   COLOUR night purple page, deep magenta to burnt orange bars, neon green and yellow accents
-   TYPE Russo One headings, VT323 labels, Barlow body; single 430px column */
+/* VOICE loud zine labels, plain factual reporting
+   IDEA a 90s punk games zine: photocopied paper, tape, stickers, ransom-note headings
+   COLOUR night purple page with halftone dots, cream xerox paper, sticker yellow, magenta, neon green
+   TYPE Russo One headlines and logo, Permanent Marker scribbles, Special Elite typewriter, VT323 labels, Barlow body */
 :root{color-scheme:dark}
-body{margin:0;background:#0d0a1a}a{color:#7dffb2;text-decoration:none}a:hover{color:#ffe14a}a:focus-visible{outline:2px solid #ffe14a;outline-offset:2px}
-.src{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.chip{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:4px 12px;border:2px solid #3a2f66;background:#18122e;font:18px/1.1 VT323,monospace;color:#7dffb2}
-.chip:hover{border-color:#7dffb2}
-.bar{transform:skewY(-2deg);background:linear-gradient(90deg,#d1146a,#c43d0a);padding:10px 20px}
-.bar>div{transform:skewY(2deg);font:22px 'Russo One',sans-serif;color:#fff;letter-spacing:.04em}
-.trl{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;min-height:44px;box-sizing:border-box;margin-top:12px;padding:6px 14px;line-height:1.1;border:2px solid #ff2e88;background:#18122e;font:20px VT323,monospace;color:#fff}
-.trl i{border-style:solid;border-width:7px 0 7px 12px;border-color:transparent transparent transparent #ff2e88}
-.it{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;margin-bottom:22px}
-.it>b{font:44px/1 'Russo One',sans-serif;color:transparent;-webkit-text-stroke:1.5px #ff2e88}
-.it>div{border-bottom:1px solid #2e2650;padding-bottom:18px}
-.tag{font:18px/1 VT323,monospace;color:#7dffb2;letter-spacing:.05em}.tag span{color:#9d93c4}
-.it h3{margin:6px 0;font-size:20px;line-height:1.25;font-weight:700;color:#fff}
-.it p{margin:0;font-size:16px;line-height:1.5;color:#c4bfd6}
-.row{padding:12px 0;border-bottom:1px dashed #3a2f66}
-.row>div:first-child{display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px;align-items:baseline}
-.day{font:22px/1 VT323,monospace;color:#7dffb2}
-.ok{font:18px VT323,monospace;color:#7dffb2}.un{font:18px VT323,monospace;color:#ffe14a}
-.row .src{margin:8px 0 0 82px}
-.pg{max-width:430px;margin:0 auto;background:#0d0a1a;font-family:Barlow,sans-serif;color:#ebe8f4;overflow:hidden}
-.mh{padding:20px 20px 22px;background:radial-gradient(120% 90% at 80% 0%,#3a1466 0%,#0d0a1a 70%)}
-.logo{margin-top:10px;font:84px/.95 'Russo One',sans-serif;transform:skewX(-10deg);background:linear-gradient(180deg,#fff 0%,#c9d0e0 42%,#3d4560 50%,#aab4cc 62%,#fff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #ff2e88)}
-.top{padding:8px 16px 0}
-.sec{padding:18px 16px 0}
-/* DESKTOP: same issue as a wide magazine spread; phones keep the 430px column above */
-@media (min-width:900px){
-  .pg{max-width:1160px;border-left:1px solid #2e2650;border-right:1px solid #2e2650}
-  .mh{padding:32px 48px 34px;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:48px;align-items:end}
-  .mh .meta{grid-column:1/-1}
-  .logo{font-size:132px}
-  .mh .side{padding-bottom:10px}
-  .top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:center;padding:24px 48px 8px}
-  .top .frame{margin:10px 6px 10px 0 !important}
-  .top .meta1{margin-top:0 !important}
-  .top h1{font-size:40px !important}
-  .bar{transform:skewY(-.8deg);padding:12px 48px}
-  .bar>div{transform:skewY(.8deg);font-size:26px}
-  .sec{padding:28px 48px 0}
-  .nw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px}
-  .it h3{font-size:22px}
-  .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start;margin-top:12px}
-  .duo .rm{padding:0 48px 0 0 !important}
-  .duo .rm>div{margin-top:0}
-  .duo .bar{padding-left:48px}
-  .duo .sec{padding-right:0}
-  .worth{padding:40px 48px 0 !important;text-align:center}
-  .worth p{font-size:20px !important}
-}
+*{box-sizing:border-box}
+body{margin:0;background:#0d0a1a;overflow-x:clip}
+a{color:#7dffb2;text-decoration:none}a:hover{color:#ffe14a}a:focus-visible{outline:3px solid #ffe14a;outline-offset:2px}
+.pg{max-width:430px;margin:0 auto;font-family:Barlow,sans-serif;color:#ebe8f4;overflow:hidden;
+  background:radial-gradient(circle,rgba(255,46,136,.16) 1.2px,transparent 1.6px) 0 0/9px 9px,#0d0a1a}
 
-/* MOTION: chrome glint on the logo, sticker wobble, blinking cursor, RU TIES stamp slam (scroll-triggered) */
-.logo{background:linear-gradient(105deg,transparent 0 40%,rgba(255,255,255,.95) 48%,transparent 56% 100%) no-repeat,linear-gradient(180deg,#fff 0%,#c9d0e0 42%,#3d4560 50%,#aab4cc 62%,#fff 100%);background-size:250% 100%,100% 100%;background-position:150% 0,0 0;-webkit-background-clip:text;background-clip:text;animation:glint 7s ease-in-out 1s infinite}
+/* masthead */
+.mh{position:relative;padding:20px 20px 26px;background:radial-gradient(120% 90% at 80% 0%,#3a1466 0%,rgba(13,10,26,0) 70%)}
+.meta{display:flex;justify-content:space-between;font:20px/1 VT323,monospace;color:#7dffb2}
+.logo{position:relative;margin-top:10px;font:84px/.95 'Russo One',sans-serif;transform:skewX(-10deg);color:transparent;filter:drop-shadow(0 3px 0 #ff2e88) drop-shadow(4px 4px 0 #000);
+  background:linear-gradient(105deg,transparent 0 40%,rgba(255,255,255,.95) 48%,transparent 56% 100%) no-repeat,linear-gradient(180deg,#fff 0%,#c9d0e0 42%,#3d4560 50%,#aab4cc 62%,#fff 100%);
+  background-size:250% 100%,100% 100%;background-position:150% 0,0 0;-webkit-background-clip:text;background-clip:text;animation:glint 7s ease-in-out 1s infinite}
 @keyframes glint{0%,70%{background-position:150% 0,0 0}90%,100%{background-position:-60% 0,0 0}}
-.sticker{animation:wob 3.2s ease-in-out infinite}
+.burst{position:absolute;top:112px;right:8px;width:92px;height:92px;z-index:2;display:grid;place-items:center;text-align:center;background:#ffe14a;color:#000;
+  clip-path:polygon(50% 0,61% 17%,79% 7%,80% 27%,100% 30%,88% 47%,100% 63%,80% 70%,79% 92%,61% 83%,50% 100%,39% 83%,21% 92%,20% 70%,0 63%,12% 47%,0 30%,20% 27%,21% 7%,39% 17%);
+  font:18px/1 'Permanent Marker',cursive;transform:rotate(12deg);animation:wob 3.2s ease-in-out infinite}
+.tagline{margin-top:14px;display:inline-block;transform:skewX(-12deg) rotate(-1.5deg);background:#ff2e88;padding:6px 14px;box-shadow:4px 4px 0 #000}
+.tagline span{display:inline-block;transform:skewX(12deg);font:15px 'Russo One',sans-serif;color:#fff;letter-spacing:.08em}
+.news{margin-top:16px;font:18px/1 VT323,monospace;color:#c4bfd6}
+.note{position:relative;margin:14px 4px 0 0;padding:16px 14px 12px;background:#ffe14a;color:#111;transform:rotate(-1deg);box-shadow:5px 5px 0 #000;font-size:16px;line-height:1.45}
+.note b{font:20px 'Permanent Marker',cursive;margin-right:6px}
+.tape{position:absolute;width:86px;height:24px;background:rgba(235,225,190,.75);box-shadow:0 1px 2px rgba(0,0,0,.3)}
+.note .tape{top:-12px;left:40%;transform:rotate(-4deg)}
+.barcode{display:flex;align-items:center;gap:10px;margin-top:14px;font:18px/1 VT323,monospace;color:#c4bfd6}
+.barcode i{display:block;width:84px;height:30px;background:repeating-linear-gradient(90deg,#ebe8f4 0 2px,transparent 2px 4px,#ebe8f4 4px 5px,transparent 5px 8px,#ebe8f4 8px 11px,transparent 11px 12px)}
+
+/* top story */
+.top{padding:8px 16px 0}
+.frame{position:relative;margin:16px 6px 0;transform:rotate(-2deg);border:4px solid #fff;box-shadow:8px 8px 0 #ff2e88,8px 8px 0 3px #000}
+.frame .tape{top:auto;bottom:-12px;left:-16px;transform:rotate(28deg)}
+.frame .tape.b{top:auto;left:auto;bottom:-12px;right:-18px;transform:rotate(-28deg)}
+.vid{position:relative;display:block;width:100%;aspect-ratio:16/9;color:#fff;
+  background:radial-gradient(circle,rgba(0,0,0,.35) 1.5px,transparent 2px) 0 0/7px 7px,repeating-linear-gradient(135deg,#2a1f4a 0 10px,#35275e 10px 20px)}
+.play{position:absolute;left:50%;top:44%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:#ff2e88;box-shadow:0 0 0 4px #0d0a1a,0 0 28px #ff2e88}
+.play::after{content:"";position:absolute;left:28px;top:20px;border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent #fff}
+.cap{position:absolute;left:10px;right:10px;bottom:10px;background:#0d0a1a;padding:6px 10px;font:18px/1.1 VT323,monospace;color:#ebe8f4;text-align:center}
+.sticker{position:absolute;top:-16px;right:-10px;transform:rotate(6deg);background:#ffe14a;color:#000;font:15px 'Russo One',sans-serif;padding:7px 11px;box-shadow:3px 3px 0 #000;animation:wob 3.2s ease-in-out infinite}
 @keyframes wob{0%,100%{transform:rotate(6deg)}50%{transform:rotate(9deg) scale(1.04)}}
-.cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
-.stamp{position:absolute;top:2px;right:0;z-index:2;padding:6px 12px 4px;border:4px double #ff3b3b;border-radius:6px;font:24px/1 'Russo One',sans-serif;letter-spacing:.06em;color:#ff3b3b;background:rgba(13,10,26,.55);transform:rotate(-12deg);mix-blend-mode:screen;-webkit-mask:repeating-radial-gradient(circle at 30% 40%,#000 0 2px,rgba(0,0,0,.82) 2px 3px);mask:repeating-radial-gradient(circle at 30% 40%,#000 0 2px,rgba(0,0,0,.82) 2px 3px);pointer-events:none}
+.kick{margin:28px 0 0;font:18px/1 VT323,monospace;color:#c4bfd6}
+.top h1{margin:8px 0 10px;font:31px/1.05 'Russo One',sans-serif;color:#fff;text-transform:uppercase;text-shadow:3px 3px 0 #ff2e88}
+.top p{margin:0;font-size:18px;line-height:1.5;color:#e2deee}
+.scrawl{display:inline-block;margin-top:14px;font:20px/1.2 'Permanent Marker',cursive;color:#7dffb2;transform:rotate(-3deg)}
+
+/* ransom-note headings */
+.ransom{margin:36px 16px 6px;font-weight:400;line-height:1;transform:rotate(-1.5deg)}
+.ransom>span{display:flex;flex-wrap:wrap;gap:4px 3px;align-items:center}
+.ransom span span{display:inline-block;padding:4px 6px 3px;box-shadow:2px 2px 0 #000}
+.ransom .sp{width:12px}
+.r1{background:#fff;color:#000;font:28px 'Russo One',sans-serif;transform:rotate(-4deg)}
+.r2{background:#ff2e88;color:#fff;font:30px 'Special Elite',monospace;transform:rotate(3deg)}
+.r3{background:#ffe14a;color:#000;font:28px 'Permanent Marker',cursive;transform:rotate(-2deg)}
+.r4{background:#000;color:#7dffb2;font:34px/0.8 VT323,monospace;transform:rotate(5deg);border:2px solid #7dffb2}
+.r5{background:#f3ecd8;color:#b0005a;font:italic 700 30px Barlow,sans-serif;transform:rotate(-5deg)}
+.r6{background:#7dffb2;color:#000;font:26px 'Russo One',sans-serif;transform:rotate(2deg)}
+.sec{padding:14px 16px 0}
+
+/* newswire cards */
+.it{position:relative;margin-bottom:-24px;padding-top:6px;break-inside:avoid}
+.card{--r:-1.3deg;position:relative;z-index:1;padding:34px 14px 56px;border:3px solid #000;transform:translateY(0) rotate(var(--r))}
+.it:nth-child(even) .card{--r:1.4deg;left:8px}
+.it:nth-child(3n) .card{--r:-.6deg;left:-6px}
+.it:nth-child(5n) .card{--r:1.8deg}
+.it:last-child{margin-bottom:0}
+.tp{position:absolute;z-index:4;top:-4px;left:22px;width:70px;height:22px;background:rgba(235,225,190,.8);transform:rotate(-5deg);box-shadow:0 1px 2px rgba(0,0,0,.3);pointer-events:none}
+.it:nth-child(even) .tp{left:auto;right:20px;transform:rotate(6deg)}
+.c1{background:#f3ecd8;color:#1a1424;box-shadow:6px 6px 0 #ff2e88,0 0 0 rgba(0,0,0,0)}
+.c2{background:#18122e;color:#ebe8f4;border-color:#3a2f66;box-shadow:6px 6px 0 #7dffb2,0 0 0 rgba(0,0,0,0)}
+.c3{background:#ffe14a;color:#111;box-shadow:6px 6px 0 #ff8a3d,0 0 0 rgba(0,0,0,0)}
+.it:nth-child(4n) .c1{box-shadow:6px 6px 0 #ff8a3d,0 0 0 rgba(0,0,0,0)}
+.tag{font:18px/1.1 VT323,monospace;letter-spacing:.05em;color:#b0005a}
+.c2 .tag{color:#7dffb2}.c3 .tag{color:#8a0047}
+.tag span{color:#4a4458}.c2 .tag span{color:#c4bfd6}.c3 .tag span{color:#3b3320}
+.it h3{margin:6px 0;font:700 20px/1.25 Barlow,sans-serif}
+.c1 h3,.c3 h3{color:#000}.c2 h3{color:#fff}
+.it p{margin:0;font-size:16px;line-height:1.5}
+.c1 p{color:#2b2433}.c2 p{color:#c4bfd6}.c3 p{color:#1d1a10}
+.stk{display:inline-block;margin:-2px 0 8px;padding:4px 10px;background:#000;color:#ffe14a;font:18px/1.1 'Permanent Marker',cursive;transform:rotate(-2deg)}
+.c3 .stk{background:#ff2e88;color:#fff}
+.src{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:4px 12px;border:2px solid #000;background:#18122e;font:18px/1.1 VT323,monospace;color:#7dffb2;box-shadow:2px 2px 0 #000}
+.c2 .chip{border-color:#3a2f66}
+.chip:hover{border-color:#7dffb2}
+.trl{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;min-height:44px;margin-top:12px;padding:6px 14px;line-height:1.1;border:2px solid #ff2e88;background:#0d0a1a;font:20px VT323,monospace;color:#fff;box-shadow:3px 3px 0 #000}
+.trl i{border-style:solid;border-width:7px 0 7px 12px;border-color:transparent transparent transparent #ff2e88}
+.trl span{color:#c4bfd6}
+.it h3.rh{margin-right:120px}
+.stamp{position:absolute;top:10px;right:8px;z-index:2;padding:6px 12px 4px;border:4px double #ff3b3b;border-radius:6px;font:24px/1 'Russo One',sans-serif;letter-spacing:.06em;color:#ff3b3b;background:rgba(13,10,26,.55);transform:rotate(-12deg);mix-blend-mode:screen;
+  -webkit-mask:repeating-radial-gradient(circle at 30% 40%,#000 0 2px,rgba(0,0,0,.82) 2px 3px);mask:repeating-radial-gradient(circle at 30% 40%,#000 0 2px,rgba(0,0,0,.82) 2px 3px);pointer-events:none}
 .js .stamp{opacity:0}
 .js .stamp.in{animation:slam .55s cubic-bezier(.2,1.6,.4,1) forwards}
 @keyframes slam{0%{opacity:0;transform:scale(2.6) rotate(-28deg)}55%{opacity:1;transform:scale(.9) rotate(-12deg)}68%{transform:scale(1.04) rotate(-11deg) translate(-2px,1px)}80%{transform:scale(1) rotate(-13deg) translate(2px,-1px)}100%{opacity:1;transform:scale(1) rotate(-12deg)}}
 .js .shake.hit{animation:shk .35s .25s ease-out}
-@keyframes shk{0%,100%{transform:none}30%{transform:translate(3px,1px)}60%{transform:translate(-2px,-1px)}}
+@keyframes shk{0%,100%{transform:rotate(var(--r))}30%{transform:rotate(var(--r)) translate(3px,1px)}60%{transform:rotate(var(--r)) translate(-2px,-1px)}}
 .ru{margin-top:10px;font:18px/1.2 VT323,monospace;color:#ff8f8f}
-@media (prefers-reduced-motion:reduce){.logo,.sticker,.cur{animation:none}.js .stamp,.js .stamp.in{opacity:1;animation:none;transform:rotate(-12deg)}.js .shake.hit{animation:none}}
+.slap{position:absolute;z-index:3;width:54px;height:54px;display:grid;place-items:center;text-align:center;font:17px/1 'Permanent Marker',cursive;box-shadow:3px 3px 0 #000;pointer-events:none;white-space:nowrap}
+.s1{background:#ffe14a;color:#000;border-radius:50%;transform:rotate(-14deg)}
+.s2{background:#ff2e88;color:#fff;transform:rotate(9deg)}
+.s3{background:#7dffb2;color:#000;transform:rotate(-6deg);clip-path:polygon(50% 0,63% 20%,86% 14%,80% 37%,100% 50%,80% 63%,86% 86%,63% 80%,50% 100%,37% 80%,14% 86%,20% 63%,0 50%,20% 37%,14% 14%,37% 20%);box-shadow:none}
+.s4{background:#000;color:#ff8f8f;border:3px solid #ff3b3b;border-radius:50%;transform:rotate(12deg)}
+.loose{position:absolute;z-index:4;padding:6px 12px;font:18px/1.1 'Permanent Marker',cursive;box-shadow:4px 4px 0 #000;pointer-events:none;white-space:nowrap}
+.gf{position:absolute;z-index:0;pointer-events:none;overflow:visible}
+.gf text{font-family:'Permanent Marker',cursive}
+.wrapg{position:relative}
+.tagwall{position:relative;z-index:1;padding:0 16px 30px;text-align:center}
+.tagwall svg{width:100%;max-width:420px;height:auto}
+.nw,.duo,.top,.finds,.worth,.end{position:relative;z-index:1}
+.doodle{display:block;margin:6px auto 0;width:220px;height:28px}
 
-/* YOUTUBE: click-to-play embeds (thumbnail first, player loads on tap, privacy-enhanced domain) */
-.yt{position:relative;margin-top:12px;aspect-ratio:16/9;background:#18122e repeating-linear-gradient(135deg,#231a3d 0 10px,#2c2150 10px 20px);border:2px solid #ff2e88;overflow:hidden}
-.yt-top{margin-top:0;border:0}
-.yt>a{position:absolute;inset:0;display:block;background-size:cover;background-position:center;color:#fff}
-.yt-play{position:absolute;left:50%;top:46%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:#ff2e88;box-shadow:0 0 0 4px #0d0a1a,0 0 28px #ff2e88}
-.yt-top .yt-play{width:72px;height:72px;margin:-36px 0 0 -36px}
-.yt-play::after{content:"";position:absolute;left:25px;top:18px;border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent #fff}
-.yt-top .yt-play::after{left:28px;top:20px;border-width:16px 0 16px 26px}
-.yt-cap{position:absolute;left:8px;right:8px;bottom:8px;background:#0d0a1a;padding:5px 10px;font:18px/1.1 VT323,monospace;color:#ebe8f4;text-align:center}
-.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* radar */
+.row{padding:12px 0;border-bottom:2px dashed #3a2f66}
+.row>div:first-child{display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px;align-items:baseline}
+.day{font:22px/1 VT323,monospace;color:#000;background:#7dffb2;padding:4px 6px;text-align:center;transform:rotate(-3deg)}
+.rt{font-size:18px;font-weight:700;color:#fff}.rp{font-size:16px;color:#c4bfd6}
+.ok{font:18px VT323,monospace;color:#7dffb2}.un{font:18px VT323,monospace;color:#ffe14a}
+.row .src{margin:8px 0 0 82px}
+
+/* rumor mill */
+.cut{margin:34px 16px 0;display:flex;align-items:center;gap:8px;font:18px 'Special Elite',monospace;color:#c4bfd6}
+.cut::after{content:"";flex:1;border-top:2px dashed #c4bfd6}
+.rm{padding:10px 16px 0}
+.rbox{position:relative;border:3px dashed #ffe14a;padding:4px 16px 18px;background:#18122e;transform:rotate(.6deg)}
+.rbox .ransom{margin:-24px 0 6px}
+.heat{display:inline-block;margin-top:14px;padding:2px 8px;background:#ff2e88;color:#fff;font:18px VT323,monospace;transform:rotate(-2deg)}
+.rbox p{margin:6px 0 0;font-size:17px;line-height:1.45;color:#ebe8f4}
+
+/* finds */
+.finds{position:relative;margin:34px 22px 0 16px;padding:22px 16px 16px;background:#f3ecd8;color:#1a1424;border:3px solid #000;box-shadow:7px 7px 0 #7dffb2;transform:rotate(-1.2deg)}
+.finds .tape{top:-13px;left:30%;transform:rotate(3deg)}
+.finds h2{margin:0;font:26px/1 'Permanent Marker',cursive;color:#b0005a}
+.finds h3{margin:10px 0 6px;font:700 19px/1.3 Barlow,sans-serif;color:#000}
+.finds p{margin:0;font-size:16px;line-height:1.5;color:#2b2433}
+
+/* worth + sign-off */
+.worth{margin:38px 16px 0;padding:18px 16px;border:3px solid #ffe14a;border-radius:14px 30px 12px 40px/30px 12px 34px 14px;transform:rotate(-.8deg)}
+.worth p{margin:0;font-size:18px;line-height:1.45;color:#ebe8f4}
+.worth b{display:block;margin-bottom:4px;font:24px 'Permanent Marker',cursive;color:#ffe14a}
+.end{padding:38px 20px 42px;text-align:center}
+.end div:first-child{font:26px 'Russo One',sans-serif;color:#fff;transform:skewX(-10deg);text-shadow:3px 3px 0 #ff2e88}
+.end div+div{margin-top:8px;font:20px VT323,monospace;color:#7dffb2}
+.cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.fine{margin-top:10px;font:18px 'Special Elite',monospace;color:#c4bfd6}
+
+/* DESKTOP: same issue as a wide zine spread; phones keep the 430px column */
+@media (min-width:900px){
+  .pg{max-width:1160px;border-left:3px solid #000;border-right:3px solid #000}
+  .mh{padding:32px 48px 34px;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:56px;align-items:end}
+  .mh .meta{grid-column:1/-1}
+  .logo{font-size:132px}
+  .burst{top:64px;right:56px;width:120px;height:120px;font-size:22px}
+  .top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:center;padding:24px 48px 8px}
+  .top .frame{margin:16px 6px 16px 0}
+  .kick{margin-top:0}
+  .top h1{font-size:42px}
+  .ransom{margin:44px 48px 6px}
+  .r1,.r3,.r6{font-size:34px}.r2,.r5{font-size:36px}.r4{font-size:42px}
+  .sec{padding:18px 48px 0}
+  .nw{column-count:2;column-gap:56px}
+  .tagwall svg{width:520px}
+  .it h3{font-size:22px}
+  .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start;padding:0 48px}
+  .duo .ransom{margin-left:0;margin-right:0}
+  .duo .sec{padding:14px 0 0}
+  .duo .cut{margin-left:0;margin-right:0}
+  .duo .rm{padding:10px 0 0}
+  .finds{max-width:620px;margin:44px auto 0}
+  .worth{max-width:760px;margin:46px auto 0;text-align:center}
+  .worth p{font-size:20px}
+}
+/* card to front: scroll, tap, hover */
+.c2::after{content:"";position:absolute;left:62%;top:0;width:7px;height:0;background:#7dffb2;border-radius:0 0 4px 4px;pointer-events:none}
+.c3::after{content:"";position:absolute;right:-3px;bottom:-3px;width:0;height:0;background:linear-gradient(315deg,#0d0a1a 50%,#cfae1f 50%);box-shadow:-3px -3px 5px rgba(0,0,0,.35);pointer-events:none}
+.it.on .card{z-index:2}
+@media (hover:hover){.it:hover .card{z-index:2}}
+@media (prefers-reduced-motion:no-preference){
+.card{will-change:transform;transition:transform .48s cubic-bezier(.22,1,.36,1),box-shadow .48s cubic-bezier(.22,1,.36,1),z-index 0s linear .48s}
+.tp{transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.c2::after{transition:height .6s cubic-bezier(.22,1,.36,1)}
+.c3::after{transition:width .45s cubic-bezier(.22,1,.36,1),height .45s cubic-bezier(.22,1,.36,1)}
+.slap{transition:scale .45s cubic-bezier(.22,1,.36,1)}
+.it.on .card{transition:transform .48s cubic-bezier(.22,1,.36,1),box-shadow .48s cubic-bezier(.22,1,.36,1),z-index 0s}
+.it.on .card{z-index:2;transform:translateY(-6px) rotate(0deg)}
+.it.on .c1{box-shadow:6px 6px 0 #ff2e88,0 12px 18px rgba(0,0,0,.3)}
+.it.on:nth-child(4n) .c1{box-shadow:6px 6px 0 #ff8a3d,0 12px 18px rgba(0,0,0,.3)}
+.it.on .c2{box-shadow:6px 6px 0 #7dffb2,0 12px 18px rgba(0,0,0,.45)}
+.it.on .c3{box-shadow:6px 6px 0 #ff8a3d,0 12px 18px rgba(0,0,0,.3)}
+.it.on .c2::after{height:22px}
+.it.on .c3::after{width:36px;height:36px}
+.it.on .tp{transform:rotate(-13deg) translate(-3px,-5px)}
+.it.on:nth-child(even) .tp{transform:rotate(14deg) translate(3px,-5px)}
+.it.on .slap{scale:1.1}
+@media (hover:hover){
+.it:hover .card{transition:transform .48s cubic-bezier(.22,1,.36,1),box-shadow .48s cubic-bezier(.22,1,.36,1),z-index 0s}
+.it:hover .card{z-index:2;transform:translateY(-6px) rotate(0deg)}
+.it:hover .c1{box-shadow:6px 6px 0 #ff2e88,0 12px 18px rgba(0,0,0,.3)}
+.it:hover:nth-child(4n) .c1{box-shadow:6px 6px 0 #ff8a3d,0 12px 18px rgba(0,0,0,.3)}
+.it:hover .c2{box-shadow:6px 6px 0 #7dffb2,0 12px 18px rgba(0,0,0,.45)}
+.it:hover .c3{box-shadow:6px 6px 0 #ff8a3d,0 12px 18px rgba(0,0,0,.3)}
+.it:hover .c2::after{height:22px}
+.it:hover .c3::after{width:36px;height:36px}
+.it:hover .tp{transform:rotate(-13deg) translate(-3px,-5px)}
+.it:hover:nth-child(even) .tp{transform:rotate(14deg) translate(3px,-5px)}
+.it:hover .slap{scale:1.1}
+}
+}
+@media (prefers-reduced-motion:reduce){.logo,.sticker,.burst,.cur{animation:none}.js .stamp,.js .stamp.in{opacity:1;animation:none;transform:rotate(-12deg)}.js .shake.hit{animation:none}}
+
+/* site version: embedded trailers, nothing plays until tapped */
+.vid iframe,.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.yt{position:relative;margin-top:12px;aspect-ratio:16/9;border:2px solid #ff2e88;background:#18122e repeating-linear-gradient(135deg,#231a3d 0 10px,#2c2150 10px 20px);box-shadow:4px 4px 0 #000}
+.ytc{margin-top:6px;font:18px/1.1 VT323,monospace;letter-spacing:.04em;color:#8a0047}
+.c2 .ytc{color:#ff8fc4}
+.sticker,.burst,.scrawl{pointer-events:none}
 </style>
 </head>
 <body>
 <div class="pg">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="spray" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="3"/></filter></svg>
 
   <!-- MASTHEAD -->
-  <div class="mh">
-    <div class="meta" style="display:flex;justify-content:space-between;font:20px/1 VT323,monospace;color:#7dffb2"><span>VOL.01 // PREVIEW</span><span>11 DEC 26</span></div>
+  <header class="mh">
+    <div class="meta"><span>VOL.01 // PREVIEW</span><span>11 DEC 26</span></div>
     <div class="logo">PARRY</div>
+    <div class="burst" aria-hidden="true">30<br>NEWS!</div>
     <div class="side">
-    <div style="margin-top:14px;display:inline-block;transform:skewX(-12deg);background:#ff2e88;padding:6px 14px"><span style="display:inline-block;transform:skewX(12deg);font:15px 'Russo One',sans-serif;color:#fff;letter-spacing:.08em">THE DAILY GAME FEED</span></div>
-    <div style="margin-top:16px;font:18px/1 VT323,monospace;color:#9d93c4">NEWS OF DEC 11 · TEST ISSUE</div>
-    <p style="margin:8px 0 0;font-size:16px;line-height:1.45;color:#ebe8f4"><b style="font:18px VT323,monospace;color:#ffe14a">TL;DR</b> Silksong's free Sea of Sorrow expansion is out today, and Exodus has a free hour-long demo on Steam.</p>
+      <div class="tagline"><span>THE DAILY GAME FEED</span></div>
+      <div class="news">NEWS OF DEC 11 · PUNK TEST ISSUE</div>
+      <div class="note"><span class="tape"></span><b>TL;DR</b>The Duskbloods lands March 18, Lords of the Fallen II on April 29, and Silksong's free Sea of Sorrow is out today.</div>
+      <div class="barcode"><i aria-hidden="true"></i><span>PRICE: FREE · NO ADS · NO SPOILERS</span></div>
     </div>
-  </div>
+  </header>
 
   <!-- TOP STORY -->
-  <div class="top">
-    <div class="frame" style="position:relative;margin:10px 6px 0;transform:rotate(-2deg);border:4px solid #fff;box-shadow:8px 8px 0 #ff2e88">
-      <div class="yt yt-top" data-id="7hj4g173FhM" data-title="Watch the Hollow Knight: Silksong Sea of Sorrow trailer on YouTube"><a href="https://www.youtube.com/watch?v=7hj4g173FhM" aria-label="Watch the Hollow Knight: Silksong Sea of Sorrow trailer on YouTube"><span class="yt-play"></span></a></div>
-      <div class="sticker" style="position:absolute;top:-14px;right:-10px;transform:rotate(6deg);background:#ffe14a;color:#000;font:13px 'Russo One',sans-serif;padding:6px 10px">BIG NEWS!</div>
+  <section class="top">
+    <div class="frame">
+      <span class="tape"></span><span class="tape b"></span>
+      <div class="vid"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/qZuKlmlkROI?rel=0&amp;playsinline=1" title="Watch The Duskbloods trailer on YouTube" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <div class="sticker">BIG NEWS!</div>
     </div>
     <div>
-    <div class="meta1" style="margin:26px 0 0;font:18px/1 VT323,monospace;color:#9d93c4">FREE EXPANSION · HOLLOW KNIGHT: SILKSONG</div>
-    <h1 style="margin:8px 0 10px;font:30px/1.05 'Russo One',sans-serif;color:#fff;text-transform:uppercase">Silksong's free Sea of Sorrow expansion arrives today</h1>
-    <p style="margin:0;font-size:18px;line-height:1.5;color:#d9d5e6">Team Cherry's first expansion sends Hornet above and below the sea of Pharloom: islands, forts and underwater caverns, with new bosses and new music by Christopher Larkin.</p>
-    <div class="src">
-      <a class="chip" href="https://gematsu.com/2026/11/hollow-knight-silksong-free-expansion-sea-of-sorrow-launches-december-11">&gt;&gt; GEMATSU</a>
+      <div class="kick">RELEASE DATE · THE DUSKBLOODS · SWITCH 2</div>
+      <h1>FromSoftware's The Duskbloods lands March 18, 2027</h1>
+      <p>The multiplayer game is a Nintendo Switch 2 exclusive, dated at The Game Awards after FromSoftware moved it out of 2026. Nintendo Life reports a limited edition Switch 2 launches the same month.</p>
+      <span class="scrawl">&lt;-- mark the calendar</span>
+      <div class="src">
+        <a class="chip" href="https://gameinformer.com/2026/12/10/the-duskbloods-from-softwares-next-game-comes-out-in-march">&gt;&gt; GAME INFORMER</a>
+        <a class="chip" href="https://www.businesswire.com/news/home/20261211774400/en/FromSoftwares-The-Duskbloods-Launch-Date-Announced-at-The-Game-Awards-2026-Coming-Exclusively-for-Nintendo-Switch-2-on-March-18-2027">&gt;&gt; PRESS RELEASE</a>
+        <a class="chip" href="https://www.nintendolife.com/news/2026/12/the-duskbloods-and-limited-edition-switch-2-console-launch-march-2027">&gt;&gt; NINTENDO LIFE</a>
+      </div>
     </div>
-    </div>
-  </div>
+  </section>
 
   <!-- NEWSWIRE -->
-  <div class="bar" style="margin:28px 0 0"><div>NEWSWIRE</div></div>
-  <div class="sec nw">
-    <div class="it"><b>01</b><div>
-      <div class="tag">[DEMO] <span>PC (STEAM)</span></div>
-      <h3>Exodus has a free hour-long demo on Steam now</h3>
-      <p>Archetype Entertainment's sci-fi RPG lets you play the Khonsu mission as male or female Jun. The full game launches April 7, 2027.</p>
-      <div class="yt" data-id="KIju_Wj6PdM" data-title="WHO LIVES FOREVER TRAILER"><a href="https://www.youtube.com/watch?v=KIju_Wj6PdM" aria-label="Play WHO LIVES FOREVER TRAILER"><span class="yt-play"></span><span class="yt-cap">WHO LIVES FOREVER TRAILER · YOUTUBE</span></a></div>
-      <div class="src"><a class="chip" href="https://www.pcgamer.com/games/rpg/you-can-play-an-hour-of-exodus-right-now-on-steam/">&gt;&gt; PC GAMER</a></div>
-    </div></div>
-    <div class="it"><b>02</b><div>
-      <div class="tag">[TRAILER] <span>PLATFORMS TBA</span></div>
-      <h3>The Witcher 4 trailer shows Cintra and a returning Iorveth</h3>
-      <p>CD Projekt Red's Game Awards trailer features Ciri and Geralt, plus new characters played by Travis Fimmel, Lady Gaga and Matthew Lewis. No release date yet.</p>
-      <div class="yt" data-id="9m71sMCwWFU" data-title="CINEMATIC TRAILER"><a href="https://www.youtube.com/watch?v=9m71sMCwWFU" aria-label="Play CINEMATIC TRAILER"><span class="yt-play"></span><span class="yt-cap">CINEMATIC TRAILER · YOUTUBE</span></a></div>
-      <div class="src"><a class="chip" href="https://www.pcgamer.com/games/the-witcher/the-witcher-4-got-a-new-trailer-at-the-game-awards-revealing-new-characters-celebrity-actors-and-a-returning-fan-favourite-from-the-witcher-2/">&gt;&gt; PC GAMER</a></div>
-    </div></div>
-    <div class="it"><b>03</b><div>
-      <div class="tag">[TRAILER] <span>PC (STEAM) · MORE TBA</span></div>
-      <h3>Capcom brings back Dead Rising with Wreckoning in 2028</h3>
-      <p>Dead Rising: Wreckoning is the first new game in the series in ten years. Steam is confirmed; other platforms are not announced yet.</p>
-      <div class="yt" data-id="_1V5KWylgHY" data-title="REVEAL TRAILER"><a href="https://www.youtube.com/watch?v=_1V5KWylgHY" aria-label="Play REVEAL TRAILER"><span class="yt-play"></span><span class="yt-cap">REVEAL TRAILER · YOUTUBE</span></a></div>
-      <div class="src"><a class="chip" href="https://www.pcgamer.com/games/action/dead-rising-is-finally-coming-back-after-10-years/">&gt;&gt; PC GAMER</a></div>
-    </div></div>
-    <div class="it"><b>04</b><div>
-      <div class="tag">[TRAILER] <span>PLATFORMS TBA</span></div>
-      <h3>Hazelight announces It Takes Another Two for 2028</h3>
-      <p>Josef Fares revealed a sequel to the co-op hit It Takes Two. It is not due until 2028.</p>
-      <div class="yt" data-id="c5oHb1s-aiQ" data-title="REVEAL TRAILER"><a href="https://www.youtube.com/watch?v=c5oHb1s-aiQ" aria-label="Play REVEAL TRAILER"><span class="yt-play"></span><span class="yt-cap">REVEAL TRAILER · YOUTUBE</span></a></div>
-      <div class="src"><a class="chip" href="https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/">&gt;&gt; PC GAMER</a></div>
-    </div></div>
-    <div class="it"><b>05</b><div>
-      <div class="tag">[TV] <span>SUMMER 2027</span></div>
-      <h3>Liberty Prime walks in the Fallout Season 3 teaser</h3>
-      <p>The TV series returns in summer 2027. The teaser follows Lucy, Max and The Ghoul, who heads to Colorado.</p>
-      
-      <div class="src"><a class="chip" href="https://www.pcgamer.com/games/fallout/everyones-favorite-communism-hating-robot-liberty-prime-just-appeared-in-the-teaser-for-fallout-season-3/">&gt;&gt; PC GAMER</a></div>
-    </div></div>
+  <div class="wrapg">
+  <svg class="gf" style="left:-4px;top:-34px;opacity:.6" viewBox="0 0 330 110" width="330" height="110" aria-hidden="true"><g transform="rotate(-7 165 55)"><text x="12" y="74" font-size="66" fill="#ff2e88" opacity=".35" filter="url(#spray)">GIT GUD</text><text x="12" y="74" font-size="66" fill="#ff2e88" stroke="#0d0a1a" stroke-width="2" paint-order="stroke">GIT GUD</text><path d="M48 72 v26" stroke="#ff2e88" stroke-width="4" stroke-linecap="round"/><circle cx="48" cy="101" r="3.0" fill="#ff2e88"/><path d="M120 76 v40" stroke="#ff2e88" stroke-width="5" stroke-linecap="round"/><circle cx="120" cy="119" r="3.8" fill="#ff2e88"/><path d="M205 70 v18" stroke="#ff2e88" stroke-width="4" stroke-linecap="round"/><circle cx="205" cy="91" r="3.0" fill="#ff2e88"/><path d="M268 66 v30" stroke="#ff2e88" stroke-width="4" stroke-linecap="round"/><circle cx="268" cy="99" r="3.0" fill="#ff2e88"/></g></svg>
+  <span class="loose" style="right:14px;top:-36px;background:#ff2e88;color:#fff;transform:rotate(7deg)">NO FILLER!</span>
+  <h2 class="ransom" aria-label="NEWSWIRE"><span aria-hidden="true"><span class="r1">N</span><span class="r2">E</span><span class="r3">W</span><span class="r4">S</span><span class="r5">W</span><span class="r6">I</span><span class="r1">R</span><span class="r2">E</span></span></h2>
   </div>
+  <svg class="doodle" viewBox="0 0 220 28" aria-hidden="true"><path d="M4 16 Q 20 2 36 16 T 68 16 T 100 16 T 132 16 T 164 16 T 196 16" fill="none" stroke="#ffe14a" stroke-width="3" stroke-linecap="round"/><path d="M200 8 l10 8 -10 8" fill="none" stroke="#ffe14a" stroke-width="3" stroke-linecap="round"/></svg>
+  <section class="sec nw">
+  <svg class="gf" style="left:-30px;top:31%;opacity:.5" viewBox="0 0 260 100" width="260" height="100" aria-hidden="true"><g transform="rotate(-14 130 50)"><text x="12" y="68" font-size="62" fill="#7dffb2" opacity=".35" filter="url(#spray)">GG EZ</text><text x="12" y="68" font-size="62" fill="#7dffb2" stroke="#0d0a1a" stroke-width="2" paint-order="stroke">GG EZ</text><path d="M40 66 v34" stroke="#7dffb2" stroke-width="4" stroke-linecap="round"/><circle cx="40" cy="103" r="3.0" fill="#7dffb2"/><path d="M110 70 v22" stroke="#7dffb2" stroke-width="4" stroke-linecap="round"/><circle cx="110" cy="95" r="3.0" fill="#7dffb2"/><path d="M180 64 v40" stroke="#7dffb2" stroke-width="5" stroke-linecap="round"/><circle cx="180" cy="107" r="3.8" fill="#7dffb2"/></g></svg><svg class="gf" style="right:-60px;top:68%;opacity:.5" viewBox="0 0 360 100" width="360" height="100" aria-hidden="true"><g transform="rotate(8 180 50)"><text x="12" y="68" font-size="50" fill="#ff8a3d" opacity=".35" filter="url(#spray)">STAY DEADLY</text><text x="12" y="68" font-size="50" fill="#ff8a3d" stroke="#0d0a1a" stroke-width="2" paint-order="stroke">STAY DEADLY</text><path d="M60 64 v26" stroke="#ff8a3d" stroke-width="4" stroke-linecap="round"/><circle cx="60" cy="93" r="3.0" fill="#ff8a3d"/><path d="M200 66 v38" stroke="#ff8a3d" stroke-width="4" stroke-linecap="round"/><circle cx="200" cy="107" r="3.0" fill="#ff8a3d"/><path d="M300 60 v18" stroke="#ff8a3d" stroke-width="3" stroke-linecap="round"/><circle cx="300" cy="81" r="2.2" fill="#ff8a3d"/></g></svg>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><span class="stk">FROMSOFT ALERT!</span><div class="tag">[ANNOUNCE] <span>PC · PS5 · XBOX SERIES</span></div><h3>FromSoftware announces Armored Core: Prisoner&#x27;s Vigil for 2027</h3><p>A new Armored Core you can play alone or with a friend in co-op. Bandai Namco publishes it in 2027.</p><div class="yt"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/F5d_0lerlL8?rel=0&amp;playsinline=1" title="REVEAL TRAILER" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="ytc">&#9654; REVEAL TRAILER</div><div class="src"><a class="chip" href="https://www.gematsu.com/2026/12/armored-core-prisoners-vigil-announced-for-ps5-xbox-series-and-pc">&gt;&gt; GEMATSU</a><a class="chip" href="https://www.bandainamcoent.com/news/armored-core-prisoners-vigil-a-new-entry-in-the-franchise-coming-2027">&gt;&gt; BANDAI NAMCO</a></div></div></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><span class="stk">SOULS-LIKE!</span><div class="tag">[DATE] <span>PC · PS5 · XBOX SERIES</span></div><h3>Lords of the Fallen II now launches April 29, 2027</h3><p>CI Games moved the sequel out of 2026 and showed a new trailer at The Game Awards. Pre-orders are open.</p><div class="yt"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/K1Sj4V7L6ZA?rel=0&amp;playsinline=1" title="TGA TRAILER" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="ytc">&#9654; TGA TRAILER</div><div class="src"><a class="chip" href="https://www.gamesradar.com/games/action-rpg/lords-of-the-fallen-2-release-date-revealed-in-gorgeously-gruesome-game-awards-trailer/">&gt;&gt; GAMESRADAR</a><a class="chip" href="https://wccftech.com/lords-of-the-fallen-ii-slips-out-of-2026-and-now-lands-april-29-2027-on-pc-ps5-and-xbox-series-xs/">&gt;&gt; WCCFTECH</a></div></div></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c2"><span class="stk">NO SPOILERS, PROMISE</span><div class="tag">[FREE DLC] <span>OUT TODAY</span></div><h3>Silksong&#x27;s free Sea of Sorrow expansion is out today</h3><p>Team Cherry&#x27;s first expansion adds islands, forts and underwater caverns, with new bosses and new music by Christopher Larkin.</p><div class="yt"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/7hj4g173FhM?rel=0&amp;playsinline=1" title="SEA OF SORROW TRAILER" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="ytc">&#9654; SEA OF SORROW TRAILER</div><div class="src"><a class="chip" href="https://www.gematsu.com/2026/11/hollow-knight-silksong-free-expansion-sea-of-sorrow-launches-december-11">&gt;&gt; GEMATSU</a><a class="chip" href="https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/">&gt;&gt; PC GAMER · LAUNCH TIMES</a></div></div></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><span class="stk">GOTY!!</span><div class="tag">[AWARDS] <span>PS5 · XBOX SERIES</span></div><h3>GTA VI wins Game of the Year at The Game Awards 2026</h3><p>Rockstar also took Best Narrative, Game Direction, Audio Design, Score and Music, Action/Adventure and Player&#x27;s Voice. Manni L. Perez won Best Performance as Lucia.</p><div class="src"><a class="chip" href="https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/">&gt;&gt; PC GAMER</a><a class="chip" href="https://kotaku.com/the-game-awards-2026-live-updates-all-of-the-winners-big-game-reveals-and-surprises-2001007148">&gt;&gt; KOTAKU</a></div></div></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><div class="tag">[PATCH] <span>PS5 · XBOX SERIES · DEC 8</span></div><h3>GTA VI&#x27;s December 8 patch fixes autosave and wanted levels</h3><p>It also fixes a mission that crashed on completion, invisible player models and getting stuck in Joey&#x27;s Mod Shop. GamesRadar says a money glitch was patched too.</p><div class="src"><a class="chip" href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/">&gt;&gt; GAMESRADAR</a><a class="chip" href="https://gamerant.com/gta-6-update-patch-notes-december-8-2026/">&gt;&gt; GAME RANT</a></div></div><span class="slap s1" aria-hidden="true" style="bottom:-8px;left:34%;transform:rotate(-11deg);font-size:16px;width:auto;min-width:54px;padding:0 9px">PATCH</span></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c3"><span class="stk">GAMELOFT PICK</span><div class="tag">[EXPANSION] <span>GAMELOFT · CONSOLES · APPLE ARCADE · NOV 18</span></div><h3>Disney Dreamlight Valley: The Keepsake Sea is Gameloft&#x27;s fourth expansion</h3><p>Sail an enchanted pirate ship, swim as Merfolk and meet Captain Jack Sparrow, Megara, Captain Hook, Wendy and Milo across three island biomes.</p><div class="yt"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/wm77kFgmbLo?rel=0&amp;playsinline=1" title="ANNOUNCEMENT TRAILER" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="ytc">&#9654; ANNOUNCEMENT TRAILER</div><div class="src"><a class="chip" href="https://www.laughingplace.com/disney-entertainment/disney-dreamlight-valley-keepsake-sea-trailer/">&gt;&gt; LAUGHING PLACE</a><a class="chip" href="https://www.nintendolife.com/news/2026/08/disney-dreamlight-valley-teases-fourth-expansion-the-keepsake-sea-and-jack-sparrow">&gt;&gt; NINTENDO LIFE · AUG</a></div></div></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><div class="tag">[REVEAL] <span>DATE TBA</span></div><h3>BioShock: Memento Mori is the next BioShock</h3><p>2K showed a short cinematic teaser at The Game Awards, the series&#x27; first new game in 13 years. No release date yet.</p><div class="src"><a class="chip" href="https://news.xbox.com/en-us/2026/12/10/bioshock-memento-mori-and-bioshock-2028-revealed/">&gt;&gt; XBOX WIRE</a><a class="chip" href="https://variety.com/2026/gaming/news/bioshock-4-teaser-title-original-game-remake-2028-1236971419/">&gt;&gt; VARIETY</a></div></div><span class="slap s2" aria-hidden="true" style="top:-18px;right:-12px;transform:rotate(-5deg)">WHOA</span></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><div class="tag">[REMAKE] <span>2028</span></div><h3>A ground-up remake of the original BioShock arrives in 2028</h3><p>It returns to Rapture with the original characters and comes out before Memento Mori.</p><div class="yt"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/pu-ofqVOFwU?rel=0&amp;playsinline=1" title="REMAKE TRAILER" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="ytc">&#9654; REMAKE TRAILER</div><div class="src"><a class="chip" href="https://www.pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original-revealed-at-the-game-awards/">&gt;&gt; PC GAMER</a></div></div><span class="slap s1" aria-hidden="true" style="bottom:-8px;left:46%;transform:rotate(12deg);font-size:16px;width:auto;min-width:54px;padding:0 9px">2028?!</span></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c2"><div class="tag">[TRAILER] <span>2027</span></div><h3>Ken Levine&#x27;s Judas gets a 2027 window and a new trailer</h3><p>Ghost Story Games showed new gameplay at The Game Awards, its first big look at the game in nearly three years.</p><div class="src"><a class="chip" href="https://www.gamesradar.com/games/fps/judas-the-next-game-from-bioshock-mastermind-ken-levine-is-coming-in-2027-and-has-a-new-trailer-after-nearly-3-quiet-years/">&gt;&gt; GAMESRADAR</a><a class="chip" href="https://gameinformer.com/the-game-awards-2026/2026/12/10/judas-gets-2027-release-window-in-new-gameplay-trailer-that">&gt;&gt; GAME INFORMER</a></div></div></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><div class="tag">[REMAKE] <span>PS5 · XBOX SERIES · SWITCH 2 · PC</span></div><h3>Resident Evil Veronica shows Claire&#x27;s story, due next fall</h3><p>Capcom&#x27;s Code: Veronica remake got a new trailer at The Game Awards. It launches in 2027.</p><div class="yt"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/6sOCTAhI3aM?rel=0&amp;playsinline=1" title="TGA TRAILER" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="ytc">&#9654; TGA TRAILER</div><div class="src"><a class="chip" href="https://kotaku.com/game-awards-2026-announcements-recap-trailers-world-premieres-2001007191">&gt;&gt; KOTAKU</a><a class="chip" href="https://www.gematsu.com/2026/06/resident-evil-veronica-announced-for-ps5-xbox-series-switch-2-and-pc">&gt;&gt; GEMATSU · JUN</a></div></div><span class="slap s2" aria-hidden="true" style="bottom:-8px;right:36px;transform:rotate(-15deg)">BOO!</span></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><div class="tag">[DLC] <span>MAR 19, 2027</span></div><h3>Resident Evil Requiem DLC Echoes of Spencer stars Chris Redfield</h3><p>The story expansion is a Chris Redfield prequel mission.</p><div class="yt"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/St1nczQiuAE?rel=0&amp;playsinline=1" title="ECHOES OF SPENCER TRAILER" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="ytc">&#9654; ECHOES OF SPENCER TRAILER</div><div class="src"><a class="chip" href="https://www.thefpsreview.com/2026/12/11/new-release-highlights-from-the-game-awards-2026-the-witcher-iv-resident-evil-requiem-dlc-007-first-light-dlc-and-more/">&gt;&gt; FPS REVIEW</a></div></div><span class="slap s4" aria-hidden="true" style="top:-18px;right:-4px;transform:rotate(10deg)">DLC!</span></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c2"><div class="tag">[DATE] <span>PS5</span></div><h3>God of War: Laufey launches May 20, 2027</h3><p>Faye is the playable character. The new story trailer shows her magic, with more focus on traversal.</p><div class="src"><a class="chip" href="https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/">&gt;&gt; PLAYSTATION BLOG</a></div></div></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><div class="tag">[TEASER] <span>DATE TBA</span></div><h3>Persona 6 teaser shows its protagonist and first music</h3><p>Atlus showed a brief look at The Game Awards and still gave no release window.</p><div class="src"><a class="chip" href="https://www.gamespot.com/articles/the-game-awards-persona-6-gets-teased-with-first-music-and-a-look-at-its-new-protagonist/">&gt;&gt; GAMESPOT</a><a class="chip" href="https://wccftech.com/persona-6-teaser-at-the-game-awards-2026-shows-the-protagonist-and-one-of-its-tracks-but-still-no-release-window/">&gt;&gt; WCCFTECH</a></div></div><span class="slap s3" aria-hidden="true" style="bottom:-8px;left:28%;transform:rotate(-7deg)">???</span></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c3"><span class="stk">OBJECTION!</span><div class="tag">[ANNOUNCE] <span>PS5 · XBOX SERIES · SWITCH 2 · PC</span></div><h3>Ace Attorney: Next Chapter is the first new Ace Attorney in a decade</h3><p>Capcom closed The Game Awards with a fully 3D teaser starring Phoenix Wright. No release date yet.</p><div class="yt"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/HHLy2Qkuw28?rel=0&amp;playsinline=1" title="TEASER TRAILER" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="ytc">&#9654; TEASER TRAILER</div><div class="src"><a class="chip" href="https://www.rpgsite.net/news/21926-ace-attorney-next-chapter-announced-for-ps5-xbox-series-switch-2-aa7">&gt;&gt; RPG SITE</a><a class="chip" href="https://www.pushsquare.com/news/2026/12/take-that-ace-attorney-is-getting-its-first-brand-new-game-in-a-decade">&gt;&gt; PUSH SQUARE</a></div></div></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c2"><div class="tag">[DEMO] <span>PC (STEAM)</span></div><h3>Exodus has a free hour-long demo on Steam now</h3><p>Archetype Entertainment&#x27;s sci-fi RPG lets you play the Khonsu mission. The full game launches April 7, 2027.</p><div class="yt"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/KIju_Wj6PdM?rel=0&amp;playsinline=1" title="WHO LIVES FOREVER TRAILER" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="ytc">&#9654; WHO LIVES FOREVER TRAILER</div><div class="src"><a class="chip" href="https://www.pcgamer.com/games/rpg/you-can-play-an-hour-of-exodus-right-now-on-steam/">&gt;&gt; PC GAMER</a></div></div></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><div class="tag">[TRAILER] <span>DATE TBA</span></div><h3>The Witcher 4 trailer shows Cintra and a returning Iorveth</h3><p>Ciri leads, Geralt appears briefly, and new characters are played by Travis Fimmel, Lady Gaga and Matthew Lewis.</p><div class="yt"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/9m71sMCwWFU?rel=0&amp;playsinline=1" title="CINEMATIC TRAILER" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="ytc">&#9654; CINEMATIC TRAILER</div><div class="src"><a class="chip" href="https://www.pcgamer.com/games/the-witcher/the-witcher-4-got-a-new-trailer-at-the-game-awards-revealing-new-characters-celebrity-actors-and-a-returning-fan-favourite-from-the-witcher-2/">&gt;&gt; PC GAMER</a></div></div><span class="slap s2" aria-hidden="true" style="top:-18px;right:-14px;transform:rotate(-12deg)">SOON</span></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><div class="tag">[TRAILER] <span>PC · PS5 · XBOX SERIES</span></div><h3>Metro 2039 appears at The Game Awards ahead of its February 4 launch</h3><p>4A Games&#x27; next Metro got a new look at the show. The date was set in September.</p><div class="src"><a class="chip" href="https://kotaku.com/game-awards-2026-announcements-recap-trailers-world-premieres-2001007191">&gt;&gt; KOTAKU</a><a class="chip" href="https://www.gematsu.com/2026/09/metro-2039-launches-february-4-2027">&gt;&gt; GEMATSU · SEP</a></div></div><span class="slap s3" aria-hidden="true" style="bottom:-8px;left:62%;transform:rotate(6deg)">★</span></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c2 shake"><span class="stamp">RU TIES</span><div class="tag">[REMAKE] <span>PLATFORMS TBA</span></div><h3 class="rh">Saber shows the first gameplay of its Knights of the Old Republic remake</h3><p>The Star Wars RPG remake was re-revealed at The Game Awards. Ben Starr and Alix Wilton Regan voice male and female Revan.</p><div class="ru">RU TIES · Saber&#x27;s group includes studios in St. Petersburg (Saber St. Petersburg, Stuntworks)</div><div class="src"><a class="chip" href="https://www.rpgsite.net/news/21916-knights-old-republic-remake-tga2026">&gt;&gt; RPG SITE</a></div></div></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c2 shake"><span class="stamp">RU TIES</span><div class="tag">[GAMEPLAY] <span>PC · CONSOLES</span></div><h3 class="rh">Atomic Heart: The Cube shows a shooter on a world that keeps rotating</h3><p>Mundfish&#x27;s shared-world RPG shooter got its first gameplay trailer. Playtest sign-ups are open.</p><div class="ru">RU TIES · Mundfish ran a Russian office and removed mentions of it from its site in 2024</div><div class="src"><a class="chip" href="https://www.rpgsite.net/news/21929-shared-world-rpg-shooter-atomic-heart-the-cube-announced-for-pc-console">&gt;&gt; RPG SITE</a><a class="chip" href="https://noisypixel.net/atomic-heart-the-cube-first-gameplay-trailer-playtest-registration/">&gt;&gt; NOISY PIXEL</a></div></div><span class="slap s4" aria-hidden="true" style="bottom:-8px;left:40%;transform:rotate(-9deg)">HMM</span></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><div class="tag">[TRAILER] <span>PC (STEAM) · MORE TBA</span></div><h3>Capcom brings back Dead Rising with Wreckoning in 2028</h3><p>Frank West returns in an outbreak near a movie studio, with film props as weapons. It&#x27;s the first new game in the series in ten years.</p><div class="yt"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/_1V5KWylgHY?rel=0&amp;playsinline=1" title="REVEAL TRAILER" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="ytc">&#9654; REVEAL TRAILER</div><div class="src"><a class="chip" href="https://www.pcgamer.com/games/action/dead-rising-is-finally-coming-back-after-10-years/">&gt;&gt; PC GAMER</a></div></div><span class="slap s1" aria-hidden="true" style="bottom:-8px;right:30px;transform:rotate(11deg);font-size:16px;width:auto;min-width:54px;padding:0 9px">ZOMBIES</span></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c2"><div class="tag">[TRAILER] <span>2028</span></div><h3>Hazelight announces It Takes Another Two</h3><p>The co-op sequel follows the father and daughter from the original. It is not due until 2028.</p><div class="yt"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/c5oHb1s-aiQ?rel=0&amp;playsinline=1" title="REVEAL TRAILER" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="ytc">&#9654; REVEAL TRAILER</div><div class="src"><a class="chip" href="https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/">&gt;&gt; PC GAMER</a></div></div></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><div class="tag">[TV] <span>SUMMER 2027</span></div><h3>Liberty Prime walks in the Fallout Season 3 teaser</h3><p>The TV series returns next summer. The teaser follows Lucy, Max and The Ghoul, who heads to Colorado.</p><div class="src"><a class="chip" href="https://www.pcgamer.com/games/fallout/everyones-favorite-communism-hating-robot-liberty-prime-just-appeared-in-the-teaser-for-fallout-season-3/">&gt;&gt; PC GAMER</a></div></div><span class="slap s1" aria-hidden="true" style="top:-18px;right:-8px;transform:rotate(-16deg);font-size:16px;width:auto;min-width:54px;padding:0 9px">NUKA!</span></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><div class="tag">[UPDATE] <span>PC · CONSOLES · DEC 1</span></div><h3>Fallout 76 World Pets update lets dogs, cats and Deathclaws follow you</h3><p>Pets come with Stay, Follow, Attack and Defend commands, and Skyline Valley gets bounty hunting. Next year the map grows into part of the Capital Wasteland.</p><div class="src"><a class="chip" href="https://wccftech.com/fallout-76-dune-awakening-free-updates-enshrouded-2027-roadmap/">&gt;&gt; WCCFTECH</a></div></div><span class="slap s2" aria-hidden="true" style="bottom:-8px;left:36%;transform:rotate(13deg);font-size:16px;width:auto;min-width:54px;padding:0 9px">PETS!</span></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c2"><div class="tag">[EVENT] <span>ALL PLATFORMS · UNTIL DEC 23</span></div><h3>No Man&#x27;s Sky reruns its Remnant expedition until December 23</h3><p>Four expeditions return this holiday; the 10th-anniversary Our Journey Continues starts Dec 23. Hello Games says it is planning the 2027 roadmap.</p><div class="src"><a class="chip" href="https://mixed-news.com/en/no-mans-sky-amd-fsr-pc-update-four-holiday-expeditions-2026/">&gt;&gt; MIXED</a></div></div></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><div class="tag">[STEAM DECK] <span>DECK VERIFIED · UNTIL DEC 14</span></div><h3>Descenders Next is free to play this weekend and adds skiing</h3><p>RageSquid&#x27;s early access extreme sports game is Steam Deck Verified and 50% off until Dec 17. Mt. Palumbo from the first game returns.</p><div class="src"><a class="chip" href="https://gamingonsteam.com/2026/12/11/steam-deck-news-descenders-next-free-weekend">&gt;&gt; GAMING ON STEAM</a></div></div><span class="slap s1" aria-hidden="true" style="bottom:-8px;right:20px;transform:rotate(-6deg)">FREE</span></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><div class="tag">[STEAM DECK] <span>JOB LISTING · DEC 7</span></div><h3>EA job listing says it is exploring SteamOS for its anti-cheat</h3><p>Javelin guards Battlefield 6 and Apex Legends, both Unsupported on Steam Deck today. EA has announced no plans.</p><div class="src"><a class="chip" href="https://gamingonsteam.com/2026/12/07/steam-deck-news-ea-javelin-anticheat-steamos">&gt;&gt; GAMING ON STEAM</a></div></div><span class="slap s1" aria-hidden="true" style="top:-18px;right:-10px;transform:rotate(8deg)">EA?!</span></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c2"><div class="tag">[INDUSTRY] <span>DEC 8</span></div><h3>Rob Pardo&#x27;s studio shuts down 11 days after launching its game</h3><p>The Blizzard veteran&#x27;s team announced the closure on Dec 8. PC Gamer reports the Arkheron developers started a last try to save the game after a player spike.</p><div class="src"><a class="chip" href="https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch">&gt;&gt; GAME DEVELOPER</a><a class="chip" href="https://pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement">&gt;&gt; PC GAMER</a></div></div><span class="slap s4" aria-hidden="true" style="bottom:-8px;left:52%;transform:rotate(-12deg)">RIP</span></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c2"><div class="tag">[INDUSTRY] <span>DEC 4</span></div><h3>PlayerUnknown Productions files for bankruptcy</h3><p>The studio founded by PUBG creator Brendan Greene filed on Dec 4.</p><div class="src"><a class="chip" href="https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy">&gt;&gt; GAME DEVELOPER</a></div></div><span class="slap s4" aria-hidden="true" style="bottom:-8px;right:26px;transform:rotate(15deg)">RIP</span></div>
+<div class="it"><i class="tp" aria-hidden="true"></i><div class="card c1"><div class="tag">[DATE] <span>PC · FEB 16</span></div><h3>Witchfire leaves early access on February 16</h3><p>The Astronauts&#x27; dark fantasy shooter gets its 1.0 release date at The Game Awards.</p><div class="src"><a class="chip" href="https://kotaku.com/game-awards-2026-announcements-recap-trailers-world-premieres-2001007191">&gt;&gt; KOTAKU</a></div></div><span class="slap s2" aria-hidden="true" style="bottom:-8px;left:30%;transform:rotate(-10deg);font-size:16px;width:auto;min-width:54px;padding:0 9px">FINALLY</span></div>
+  </section>
 
   <div class="duo">
   <div>
   <!-- RELEASE RADAR -->
-  <div class="bar" style="margin:10px 0 0"><div>RELEASE RADAR</div></div>
-  <div class="sec" style="padding-top:16px">
+  <div class="wrapg">
+  <svg class="gf" style="left:-6px;top:-30px;opacity:.45" viewBox="0 0 330 90" width="330" height="90" aria-hidden="true"><g transform="rotate(-5 165 45)"><text x="12" y="61" font-size="44" fill="#7dffb2" opacity=".35" filter="url(#spray)">NO SPOILERS</text><text x="12" y="61" font-size="44" fill="#7dffb2" stroke="#0d0a1a" stroke-width="2" paint-order="stroke">NO SPOILERS</text><path d="M60 60 v22" stroke="#7dffb2" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="85" r="2.2" fill="#7dffb2"/><path d="M170 62 v34" stroke="#7dffb2" stroke-width="4" stroke-linecap="round"/><circle cx="170" cy="99" r="3.0" fill="#7dffb2"/><path d="M260 56 v16" stroke="#7dffb2" stroke-width="3" stroke-linecap="round"/><circle cx="260" cy="75" r="2.2" fill="#7dffb2"/></g></svg>
+  <span class="loose" style="right:6px;top:-36px;background:#7dffb2;color:#000;transform:rotate(-6deg)">SAVE THE DATE</span>
+  <h2 class="ransom" aria-label="RELEASE RADAR"><span aria-hidden="true"><span class="r1">R</span><span class="r2">E</span><span class="r3">L</span><span class="r4">E</span><span class="r5">A</span><span class="r6">S</span><span class="r1">E</span><i class="sp"></i><span class="r2">R</span><span class="r3">A</span><span class="r4">D</span><span class="r5">A</span><span class="r6">R</span></span></h2>
+  </div>
+  <div class="sec">
     <div class="row">
-      <div><span class="day">MON 14</span><div><div style="font-size:18px;font-weight:700;color:#fff">Frostpunk 2: The Surge (expansion)</div><div style="font-size:16px;color:#9d93c4">PC · PS5 · Xbox Series · <span class="ok">CONFIRMED</span></div></div></div>
+      <div><span class="day">MON 14</span><div><div class="rt">Frostpunk 2: The Surge (expansion)</div><div class="rp">PC · PS5 · Xbox Series · <span class="ok">CONFIRMED</span></div></div></div>
       <div class="src"><a class="chip" href="https://cogconnected.com/2026/11/frostpunk-2-the-surge-expansion-unleashes-new-threats-on-14-december/">&gt;&gt; COGCONNECTED</a></div>
     </div>
     <div class="row">
-      <div><span class="day">MON 14</span><div><div style="font-size:18px;font-weight:700;color:#fff">Silver Palace</div><div style="font-size:16px;color:#9d93c4">PC · <span class="un">1 SOURCE</span></div></div></div>
-      <div class="src"><a class="chip" href="https://screenrant.com/december-2026-video-games-releases-schedule-lineup/">&gt;&gt; SCREENRANT · NOV 29</a></div>
+      <div><span class="day">MON 14</span><div><div class="rt">Silver Palace</div><div class="rp">PC · <span class="ok">CONFIRMED</span> at The Game Awards</div></div></div>
+      <div class="src"><a class="chip" href="https://kotaku.com/game-awards-2026-announcements-recap-trailers-world-premieres-2001007191">&gt;&gt; KOTAKU</a></div>
     </div>
     <div class="row">
-      <div><span class="day">WED 16</span><div><div style="font-size:18px;font-weight:700;color:#fff">Haul Yeah</div><div style="font-size:16px;color:#9d93c4">PC · PS5 · Xbox Series · <span class="un">1 SOURCE</span></div></div></div>
+      <div><span class="day">WED 16</span><div><div class="rt">Haul Yeah</div><div class="rp">PC · PS5 · Xbox Series · <span class="un">1 SOURCE</span></div></div></div>
       <div class="src"><a class="chip" href="https://screenrant.com/december-2026-video-games-releases-schedule-lineup/">&gt;&gt; SCREENRANT · NOV 29</a></div>
     </div>
   </div>
   </div>
+  <div>
   <!-- RUMOR MILL -->
-  <div class="rm" style="padding:28px 16px 0">
-    <div style="border:2px dashed #ffe14a;padding:16px">
-      <div style="font:22px 'Russo One',sans-serif;color:#ffe14a">RUMOR MILL</div>
-      <div style="margin-top:12px"><span style="font:18px VT323,monospace;color:#ff2e88">HEAT: LIKELY</span><p style="margin:4px 0 0;font-size:17px;line-height:1.45">GTA VI on PC in Q1 2027, per four anonymous sources of GamesBeat (Oct 13, updated Nov 18). Rockstar has not announced a PC version.</p>
-        <div class="src"><a class="chip" href="https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/">&gt;&gt; GAMESBEAT</a></div></div>
-      <div style="margin-top:16px"><span style="font:18px VT323,monospace;color:#ff2e88">HEAT: MAYBE</span><p style="margin:4px 0 0;font-size:17px;line-height:1.45">GTA 6 Online may not arrive until summer 2027 or later, according to Kotaku's sources. Rockstar has said nothing about the mode.</p>
-        <div class="src"><a class="chip" href="https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683">&gt;&gt; KOTAKU</a></div></div>
+  <div class="cut" aria-hidden="true">✂ CUT HERE</div>
+  <div class="rm">
+    <div class="rbox">
+      <span class="loose" style="right:-8px;bottom:-18px;background:#ffe14a;color:#000;transform:rotate(-5deg)">UNCONFIRMED!</span>
+      <h2 class="ransom" aria-label="RUMOR MILL"><span aria-hidden="true"><span class="r1">R</span><span class="r2">U</span><span class="r3">M</span><span class="r4">O</span><span class="r5">R</span><i class="sp"></i><span class="r6">M</span><span class="r1">I</span><span class="r2">L</span><span class="r3">L</span></span></h2>
+      <span class="heat">HEAT: LIKELY</span><p>GTA VI on PC in Q1 2027, per four anonymous sources of GamesBeat (Oct 13, updated Nov 18). Rockstar has not announced a PC version.</p>
+      <div class="src"><a class="chip" href="https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/">&gt;&gt; GAMESBEAT</a></div>
+      <span class="heat">HEAT: MAYBE</span><p>GTA 6 Online may not arrive until summer 2027 or later, according to Kotaku's sources. Rockstar has said nothing about the mode.</p>
+      <div class="src"><a class="chip" href="https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683">&gt;&gt; KOTAKU</a></div>
     </div>
   </div>
   </div>
+  </div>
 
+  <!-- GTA VI FINDS -->
+  <div class="finds">
+    <span class="tape"></span>
+    <span class="loose" style="right:-10px;top:-20px;background:#ff2e88;color:#fff;transform:rotate(-8deg)">TRY THIS!</span>
+    <h2>GTA VI FINDS</h2>
+    <h3>A bulletproof muscle car hides in a biker garage</h3>
+    <p>Climb onto the roof of Hog Stars Garage in Ambrosia, drop through the skylight and drive out the barbed-wire Bravado Devil's Rope Gauntlet. It has no tracker, so you can register it; explosions still wreck it.</p>
+    <div class="src"><a class="chip" href="https://www.player.one/gta-6-players-can-find-secret-bulletproof-muscle-car-hidden-inside-biker-garage-164775">&gt;&gt; PLAYERONE · DEC 9</a></div>
+  </div>
 
-  <!-- WORTH YOUR TIME -->
-  <div class="worth" style="padding:26px 16px 0">
-    <p style="margin:0;font-size:17px;line-height:1.45;color:#ebe8f4"><b style="color:#ffe14a">Worth your attention:</b> Sea of Sorrow, free today, and the Exodus demo on Steam.</p>
+  <!-- WORTH YOUR ATTENTION -->
+  <div class="worth">
+    <span class="loose" style="right:-6px;top:-22px;background:#ffe14a;color:#000;transform:rotate(6deg)">READ THIS</span>
+    <p><b>Worth your attention:</b>The Duskbloods on March 18, Lords of the Fallen II on April 29, and Sea of Sorrow, free today.</p>
   </div>
 
   <!-- SIGN-OFF -->
-  <div style="padding:34px 20px 38px;text-align:center">
-    <div style="font:26px 'Russo One',sans-serif;color:#fff;transform:skewX(-10deg)">END OF TRANSMISSION</div>
-    <div style="margin-top:6px;font:20px VT323,monospace;color:#7dffb2">NEXT DROP 08:45 KYIV · STAY TUNED<span class="cur">_</span></div>
-  </div>
+  <footer class="end">
+    <div>END OF TRANSMISSION</div>
+    <div>NEXT DROP 08:45 KYIV · STAY TUNED<span class="cur">_</span></div>
+    <div class="fine">photocopied with love. do not fold.</div>
+  </footer>
+  <div class="tagwall"><svg class="wall" style="" viewBox="0 0 420 120" width="420" height="120" aria-hidden="true"><g transform="rotate(-4 210 60)"><text x="12" y="81" font-size="64" fill="#ffe14a" opacity=".35" filter="url(#spray)">PARRY 4 LIFE</text><text x="12" y="81" font-size="64" fill="#ffe14a" stroke="#0d0a1a" stroke-width="2" paint-order="stroke">PARRY 4 LIFE</text><path d="M40 84 v30" stroke="#ffe14a" stroke-width="4" stroke-linecap="round"/><circle cx="40" cy="117" r="3.0" fill="#ffe14a"/><path d="M130 86 v44" stroke="#ffe14a" stroke-width="5" stroke-linecap="round"/><circle cx="130" cy="133" r="3.8" fill="#ffe14a"/><path d="M230 82 v22" stroke="#ffe14a" stroke-width="4" stroke-linecap="round"/><circle cx="230" cy="107" r="3.0" fill="#ffe14a"/><path d="M330 78 v36" stroke="#ffe14a" stroke-width="5" stroke-linecap="round"/><circle cx="330" cy="117" r="3.8" fill="#ffe14a"/></g></svg></div>
 </div>
 <script>
 {
+  const its=[...document.querySelectorAll('.it')];
+  let cur=null,st=0;
+  const front=it=>{if(it===cur)return;if(cur)cur.classList.remove('on');if(it)it.classList.add('on');cur=it};
+  its.forEach(it=>it.addEventListener('click',()=>front(it)));
+  const mq=matchMedia('(max-width:899px), (hover:none)');
+  const dist=(r,mid)=>r.top<=mid&&r.bottom>=mid?0:Math.min(Math.abs(r.top-mid),Math.abs(r.bottom-mid));
+  const pick=()=>{if(!mq.matches)return;const mid=innerHeight/2;let best=null,bd=1e9;
+    for(const it of its){const r=it.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)continue;const d=Math.abs((r.top+r.bottom)/2-mid);if(d<bd){bd=d;best=it}}
+    if(best&&dist(best.getBoundingClientRect(),mid)>innerHeight*.2)best=null;
+    if(cur&&best&&best!==cur){const r=cur.getBoundingClientRect();if(Math.abs((r.top+r.bottom)/2-mid)-bd<48)best=cur}
+    front(best)};
+  addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>requestAnimationFrame(pick),140)},{passive:true});
+  if('onscrollend' in window)addEventListener('scrollend',()=>{clearTimeout(st);requestAnimationFrame(pick)});
+  requestAnimationFrame(pick);
   const stamps=[...document.querySelectorAll('.stamp')];
   const hit=s=>{s.classList.add('in');const box=s.closest('.shake');if(box)box.classList.add('hit')};
   if('IntersectionObserver' in window){
@@ -213,14 +391,6 @@ body{margin:0;background:#0d0a1a}a{color:#7dffb2;text-decoration:none}a:hover{co
     stamps.forEach(s=>io.observe(s));
   }else stamps.forEach(hit);
 }
-</script>
-<script>
-(function(){document.querySelectorAll('.yt').forEach(function(b){var id=b.dataset.id,a=b.querySelector('a');
-a.style.backgroundImage='url(https://i.ytimg.com/vi/'+id+'/hqdefault.jpg)';
-a.addEventListener('click',function(e){e.preventDefault();var f=document.createElement('iframe');
-f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1';f.title=b.dataset.title||'YouTube trailer';
-f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
-b.innerHTML='';b.appendChild(f);});});})();
 </script>
 </body>
 </html>
